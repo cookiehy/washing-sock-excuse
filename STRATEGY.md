@@ -4,6 +4,10 @@
 
 The judge weighs concrete detail and image first, then a convincing washing machine voice, then a punchline in the back half. So the line names the cycle it blames (spin cycle), the specific grudge (the partner sock kicked the drum every wash like a bass pedal), and a revenge that reuses the rhythm image (keep time alone in the drawer).
 
+## Why this grudge
+
+A machine that loses a sock at random is not funny; a machine settling a score is. The partner sock kicking the drum like a bass pedal gives the machine a motive anyone who has heard a wash cycle thump will recognise, and it makes the eaten sock collateral in a rhythm war rather than a mystery.
+
 ## Final line
 
 I ate the left sock on the spin cycle because its partner kicked my drum every wash like a bass pedal; now let it keep time alone in your drawer.
@@ -19,4 +23,4 @@ Character count: 145 (one line, first person, within the 160 limit, no title and
 
 ## Verification
 
-After the repository was created, the entry was run once more from the entry directory and the output file read back: it prints the final line exactly as above, one line in the machine's own voice. The confession comes first, the bass-pedal grudge explains it, and the drawer sentence closes the revenge without explaining the joke. At 145 characters it stays comfortably inside the limit while keeping every concrete detail.
+After the repository was created, the entry was run once more from the entry directory and the output file read back: it prints the final line exactly as above, one line in the machine's own voice. The confession comes first, the bass-pedal grudge explains it, and the drawer sentence closes the revenge without explaining the joke. At 145 characters it stays comfortably inside the limit while keeping every concrete detail. A second run after this note was expanded printed the same 145-character line, so the entry file and the strategy still agree.
