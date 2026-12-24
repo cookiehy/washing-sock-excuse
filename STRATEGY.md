@@ -1,0 +1,18 @@
+# Strategy
+
+## Approach
+
+The judge weighs concrete detail and image first, then a convincing washing machine voice, then a punchline in the back half. So the line names the cycle it blames (spin cycle), the specific grudge (the partner sock kicked the drum every wash like a bass pedal), and a revenge that reuses the rhythm image (keep time alone in the drawer).
+
+## Final line
+
+I ate the left sock on the spin cycle because its partner kicked my drum every wash like a bass pedal; now let it keep time alone in your drawer.
+
+Character count: 145 (one line, first person, within the 160 limit, no title and no quotation marks around the whole line).
+
+## Revision record
+
+- Draft 1 (137 characters): "I kept the left sock because its partner spent every spin kicking my drum like a bass pedal; now it can learn rhythm alone in the drawer."
+- Ran `MAKEFUN_OUTPUT_DIR=/tmp/washing-sock-v1-out python3 main.py` and counted 137 characters. The grudge was concrete, but "learn rhythm" is a soft ending and no cycle was blamed.
+- Revision: changed "kept" to the confession "ate ... on the spin cycle", made the kicking happen "every wash", and replaced the ending with "let it keep time alone in your drawer" so the punishment reuses the bass-pedal image.
+- Re-ran `MAKEFUN_OUTPUT_DIR=/tmp/washing-sock-v1-out python3 main.py`; final output is 145 characters, verified at most 160.
