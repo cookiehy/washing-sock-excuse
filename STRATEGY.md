@@ -16,3 +16,7 @@ Character count: 145 (one line, first person, within the 160 limit, no title and
 - Ran `MAKEFUN_OUTPUT_DIR=/tmp/washing-sock-v1-out python3 main.py` and counted 137 characters. The grudge was concrete, but "learn rhythm" is a soft ending and no cycle was blamed.
 - Revision: changed "kept" to the confession "ate ... on the spin cycle", made the kicking happen "every wash", and replaced the ending with "let it keep time alone in your drawer" so the punishment reuses the bass-pedal image.
 - Re-ran `MAKEFUN_OUTPUT_DIR=/tmp/washing-sock-v1-out python3 main.py`; final output is 145 characters, verified at most 160.
+
+## Verification
+
+After the repository was created, the entry was run once more from the entry directory and the output file read back: it prints the final line exactly as above, one line in the machine's own voice. The confession comes first, the bass-pedal grudge explains it, and the drawer sentence closes the revenge without explaining the joke. At 145 characters it stays comfortably inside the limit while keeping every concrete detail.
